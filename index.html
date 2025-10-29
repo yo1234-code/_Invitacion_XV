@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>San Valentin Carta 1v</title>
+</head>
+<body>
+    <!-- 🎵 Música -->
+  <audio id="musica" src="Mi corazon encantado.mp3" loop></audio>
+  
+    <div class="contenedor">
+        <div class="envoltura-sobre">
+            <div class="sobre">
+                <div class="carta">
+                    <div class="contenido">
+                         <img src="XV.jpg" alt="Invitación XV Años">" 
+                            <style>
+                                body {
+                                margin: 0;
+                                height: 100vh;
+                                display: flex;
+                                justify-content: center;
+                                background: linear-gradient(135deg, #f7e9d7, #e3c7a4);
+                                perspective: 1000px;
+                                font-family: 'Poppins', sans-serif;}
+                                </style>
+                          </body>
+                        </body>
+                        </p><
+                    </div>
+                </div>
+            </div>
+            <div class="corazon"></div>
+            <div class="solapa-derecha"></div>
+            <div class="solapa-izquierda"></div>
+        </div>
+    </div>
+    <h1>¡Con gusto te esperamos! ❤️ </h1> 
+    <!-- <script src="script_v2.js"></script> -->
+     <script src="script_v2.js"></script>
+     <script>
+  // Reproduce la música cuando se abre la carta o se hace clic en el corazón
+  document.addEventListener('click', () => {
+    const musica = document.getElementById('musica');
+    musica.play().catch(error => {
+      console.log('El navegador bloqueó la reproducción automática:', error);
+    });
+  });
+</script>
+</body>
+</html>
